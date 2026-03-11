@@ -1,0 +1,109 @@
+.WTL {
+    background: #1E1E1C;
+    padding: 80px 0;
+    color: #e0e0e0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.WTL-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+    margin-bottom: 50px;
+}
+
+.WTL-info {
+    flex: 1;
+    max-width: 650px;
+}
+
+.WTL-tittle {
+    font-family: 'Raleway', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.WTL-tittle span {
+    display: block;
+    font-weight: 700;
+}
+
+.WTL-text {
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #DFDFDF;
+    margin-bottom: 20px;
+}
+
+.WTL-image img {
+    max-width: 450px;
+    border-radius: 8px;
+    box-shadow: 0 0 50px rgba(207, 165, 100, 0.2);
+}
+
+.WTL-card {
+    background: #111111;
+    padding: 60px;
+    border-radius: 4px;
+}
+
+.WTL-card-tittle {
+    margin-bottom: 40px;
+    font-size: 24px;
+    font-family: 'Raleway', sans-serif;
+    color: #F5F5F5;
+    font-weight: 500;
+}
+
+.WTL-principles {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.WTL-principle-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.WTL-principle-icon {
+    flex-shrink: 0;
+}
+
+.WTL-card-subtittle {
+    font-family: 'Raleway', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #F5F5F5;
+    margin-bottom: 10px;
+}
+
+.WTL-card-text {
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #DFDFDF;
+    line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+    .WTL-top {
+        flex-direction: column;
+    }
+    
+    .WTL-image img {
+        width: 100%;
+        max-width: none;
+    }
+}

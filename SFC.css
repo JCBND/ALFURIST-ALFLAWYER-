@@ -1,0 +1,151 @@
+.SFC {
+    background: #2D2D2B;
+    padding: 80px 0;
+    color: #e0e0e0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.SFC-title {
+    color: #F5F5F5;
+    text-align: left;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 60px;
+    font-family: 'Raleway', sans-serif;
+}
+
+.SFC-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.SFC-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;                       
+    padding: 40px 30px;
+    background: #222222;
+    border-radius: 16px;
+    border: 1px solid #333333;
+    transition: all 0.3s ease;
+}
+
+.SFC-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.SFC-card-tittle {
+    width: 100%;  
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #CFA564;
+    line-height: 1.2;
+    font-family: 'Roboto', sans-serif;
+    padding-bottom: 20px;
+}
+
+.SFC-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1; 
+}
+
+.SFC-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  color: #cccccc;
+  font-family: 'Roboto', sans-serif;
+
+}
+
+.custom-check-wrapper {
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.custom-check {
+  width: 24px;
+  height: 24px;
+}
+
+.SFC-card-link, .SFC-more-btn {
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  color: inherit;      
+  transition: color 0.3s ease;
+}
+
+.SFC-content-wrap {
+    width: 100%;
+    display: block;
+}
+
+@media (max-width: 992px) {
+    .SFC {
+        padding: 60px 0;
+    }
+
+    .SFC-title {
+        font-size: 30px;
+        margin-bottom: 40px;
+        text-align: center; 
+    }
+
+    .SFC-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .SFC-grid {
+        display: grid; 
+        grid-template-columns: 1fr; 
+        width: 100%;
+        justify-items: stretch; 
+        gap: 20px;
+    }
+
+    .SFC-card {
+        width: 100% !important; 
+        max-width: none !important; 
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 20px; 
+        display: flex; 
+        box-sizing: border-box;
+    }
+
+    .SFC-card-link {
+        display: block;
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .SFC-title {
+        font-size: 26px;
+    }
+
+    .SFC-list li {
+        font-size: 15px; 
+    }
+}
+
+
+

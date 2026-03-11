@@ -1,0 +1,364 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+body {
+  padding-top: 120px; 
+  transition: padding-top 0.3s ease-in-out;
+}
+
+body.scrolled-body {
+  padding-top: 80px; 
+}
+
+section:first-of-type, .maim-hero {
+  margin-top: 0 !important;
+}
+
+body, h1, h2, h3, h4, h5, h6, .mainNavigation_dim a, .buttonLarge_dim {
+  font-family: 'Raleway', system-ui, -apple-system, sans-serif;
+}
+
+.contacts .phone a,
+.phone a,
+.getConsult_dim a.buttonLarge_dim,
+.buttonLarge_dim {
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 500;       
+  letter-spacing: 0.5px;   
+  font-size: 15px;        
+}
+
+.phone a {
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 800;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: #2c2c2c;
+  transition: transform 0.3s ease-in-out; 
+}
+
+.header .container:first-child {
+  height: 80px; 
+  display: flex;
+  align-items: center;
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center; 
+  justify-content: space-between; 
+  padding: 0 20px;
+}
+
+.header .container:first-child {
+  padding: 15px 20px;
+  transition: all 0.3s ease;
+}
+
+.header-bottom {
+  height: 40px; 
+    background: #2c2c2c;
+    border-top: 1px solid rgba(207, 165, 100, 0.2);
+    display: flex; 
+    align-items: center;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+.header-bottom .container {
+    justify-content: flex-start !important; 
+    display: flex;
+    width: 100%;
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 0 20px; 
+}
+
+.breadcrumbs {
+  color: #F5F5F5 !important;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumbs .sep {
+  margin: 0 8px;
+  color: #CFA564;
+}
+
+.header.scrolled .header-bottom {
+  height: 0;
+  opacity: 0;
+  border-top-color: transparent;
+}
+
+.header.scrolled .container:first-child {
+  padding: 5px 20px; 
+}
+
+.breadcrumbs a, 
+.breadcrumbs a:visited, 
+.breadcrumbs a:active {
+  color: #F5F5F5 !important; 
+  text-decoration: none;      
+  font-family: 'Raleway', sans-serif;
+  transition: color 0.3s ease;
+}
+
+.breadcrumbs span:not(.sep) {
+  color: rgba(245, 245, 245, 0.7); /* Чуть приглушенный для красоты */
+}
+
+.breadcrumbs a:hover {
+  color: #c5a367 !important;
+}
+
+
+.logo img{
+  width: 170px;
+  height: auto;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.logo-text {
+  margin-left: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 50px; 
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #F5F5F5;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+.nav-list a:hover {
+  color: #c5a367;
+}
+
+.contacts {
+  text-align: right;
+}
+
+.phone {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.phone a {
+  color: #F5F5F5;
+  text-decoration: none;
+  margin-left: 10px;
+  transition: color 0.3s;
+}
+
+.callback {
+  font-size: 12px;
+  color: #aaaaaa;
+  display: block;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+.brand {
+  font-size: 40px;
+  font-weight: bold;
+  color: #c5a367;
+  transition: color 0.3s ease;
+}
+
+.logo-link:hover {
+  opacity: 0.8;
+}
+
+.logo-link:hover .brand {
+  color: #ffffff;
+}
+
+.logo-link:hover .logo-img {
+  transform: scale(1.1);
+}
+
+.phone:hover a {
+  color: #CFA564; 
+}
+
+.services-dropdown {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  width: 100%;
+  background: rgba(44, 44, 44, 0.95); 
+  
+  backdrop-filter: blur(12px); 
+  -webkit-backdrop-filter: blur(12px); 
+
+  border-bottom: 1px solid rgba(207, 165, 100, 0.2);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+
+  max-height: calc(100vh - 80px);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 40px 0;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(10px)
+}
+
+.services-dropdown.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* Responsive styles for header and navigation */
+.burger-menu {
+    display: none; /* Hidden by default on desktop */
+    width: 30px;
+    height: 20px;
+    position: relative;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 1100; /* Higher than main menu */
+}
+
+.burger-menu span {
+    display: block;
+    height: 2px;
+    width: 100%;
+    background-color: #CFA564;
+    border-radius: 9px;
+    transition: all 0.3s ease-in-out;
+}
+
+.burger-menu.active span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.burger-menu.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger-menu.active span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+@media (max-width: 992px) {
+    /* Уменьшаем отступ тела, так как шапка станет компактнее */
+    body {
+        padding-top: 100px !important;
+    }
+    
+    body.scrolled-body {
+        padding-top: 70px !important;
+    }
+
+    /* Включаем бургер */
+    .burger-menu {
+        display: flex;
+    }
+
+    /* Прячем основное меню в мобильную панель */
+    .nav-list {
+        position: fixed;
+        top: 0;
+        right: -100%; /* Спрятано за экраном */
+        width: 280px;
+        height: 100dvh;
+        background: #2c2c2c;
+        flex-direction: column;
+        padding: 100px 30px;
+        gap: 30px;
+        transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: -10px 0 30px rgba(0,0,0,0.5);
+        z-index: 1050;
+    }
+
+    /* Когда меню активно (нужен будет JS класс .active для .nav-list) */
+    .nav-list.active {
+        right: 0;
+    }
+
+    /* Уменьшаем логотип */
+    .logo img {
+        width: 130px;
+    }
+
+    /* Прячем лишние детали в контактах, оставляем только иконку или мелкий текст */
+    .callback {
+        display: none;
+    }
+
+    .phone a {
+        font-size: 16px;
+    }
+}
+
+/* --- ТЕЛЕФОНЫ (Ниже 576px) --- */
+@media (max-width: 576px) {
+    .header .container:first-child {
+        height: 60px; /* Еще компактнее */
+        padding: 10px 15px;
+    }
+
+    /* Хлебные крошки делаем прокручиваемыми, чтобы не переносились */
+    .header-bottom {
+        height: 35px;
+    }
+
+    .breadcrumbs {
+        font-size: 12px;
+        white-space: nowrap; /* В одну строку */
+        overflow-x: auto;   /* Можно листать вправо-влево */
+        -webkit-overflow-scrolling: touch;
+        width: 100%;
+    }
+
+    .breadcrumbs::-webkit-scrollbar {
+        display: none; /* Прячем некрасивый скролл */
+    }
+
+    .logo img {
+        width: 110px;
+    }
+}

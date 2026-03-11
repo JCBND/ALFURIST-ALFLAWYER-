@@ -1,0 +1,252 @@
+.CONS {
+    background: #1a1a1a;
+    color: #ffffff;
+    padding: 80px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+} 
+
+.CONS-content-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    width: 100%;
+}
+
+.CONS-info {
+    flex: 1;
+    max-width: 750px;
+}
+
+.CONS-tittle {
+    text-align: left;
+    margin-bottom: 60px;
+    color: #F5F5F5;
+    font-size: 36px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+}
+
+.CONS-subtittle {
+    color: #F5F5F5;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.CONS-text {
+    color: #DFDFDF;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    margin: 0px;
+    line-height: 1.6;
+}
+
+.CONS-benefits {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+}
+
+.CONS-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.custom-check-wrapper {
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.custom-check {
+  width: 24px;
+  height: 24px;
+}
+
+.CONS-form-card {
+    flex: 0 0 400px; 
+    background: #111111; 
+    padding: 40px 30px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-tittle {
+    font-family: 'Raleway', sans-serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 400;
+    position: relative;
+}
+
+.form-subtittle {
+    font-family: 'Raleway', sans-serif;
+    font-size: 16px;
+    margin-bottom: 30px;
+    font-weight: 400;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.form-subtittle::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;        
+    height: 2px;        
+    background-color: #CFA564; 
+}
+
+.callback-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.callback-form input,
+.callback-form textarea {
+    width: 100%;
+    background: #5A6064;
+    border: none;
+    border-radius: 6px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    color: #DFDFDF;
+    font-family: 'Raleway', sans-serif;
+    font-size: 16px;
+    outline: none;
+}
+
+.callback-form input::placeholder,
+.callback-form textarea::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.callback-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+.agreement {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 25px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.agreement input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    cursor: pointer;
+}
+
+.agreement-text {
+    font-size: 14px;
+    color: #717E85;
+    line-height: 1.4;
+    text-align: left;
+    font-family: 'Raleway', sans-serif;
+    border-bottom: 1px solid rgba(207, 165, 100, 0.3);
+}
+
+.agreement-text a {
+    color: #CFA564;
+    text-decoration: none;
+}
+
+.btn-submit {
+    width: 100%;
+    background: #CFA564;
+    color: #ffffff;
+    border: none;
+    padding: 18px;
+    border-radius: 6px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s ease
+}
+
+.btn-submit:hover {
+    background: #B89358;
+}
+
+@media (max-width: 1024px) {
+    .CONS {
+        padding: 60px 20px; 
+    }
+
+    .CONS-content-wrap {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .CONS-info {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .CONS-tittle {
+        text-align: center;
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .CONS-item {
+        text-align: left; 
+    }
+
+    .CONS-form-card {
+        flex: 1 1 auto;
+        width: 100%;
+        max-width: 500px; 
+    }
+}
+
+@media (max-width: 768px) {
+    .CONS-subtittle {
+        font-size: 20px;
+    }
+
+    .CONS-text {
+        font-size: 16px;
+    }
+
+    .btn-submit {
+        padding: 15px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .CONS {
+        padding: 40px 15px;
+    }
+
+    .CONS-tittle {
+        font-size: 24px;
+    }
+
+    .CONS-form-card {
+        padding: 30px 20px;
+    }
+}
